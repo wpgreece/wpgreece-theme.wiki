@@ -3,5 +3,5 @@ Welcome to the wpgreece-theme wiki!
 
 For bulk menu changes we use the class menu-icon as font sizing, color, responsiveness etc.
 
-For specific icons we are using classes.
+For specific icons we are using classes.</br>
 ![Theme icon](https://drive.google.com/file/d/0BwBvTQymM0xPeTFUSElzX0tweFE/view?usp=sharing) to use this icon add class themes
