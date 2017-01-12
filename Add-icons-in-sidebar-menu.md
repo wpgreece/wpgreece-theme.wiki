@@ -23,5 +23,5 @@ To display icons you have to use a second _class_. You can select between the fo
 
 ![News](https://www.dropbox.com/s/eh0e81vlvk0o34c/news.png?raw=1) to use this icon add _class_ **news**
 
-Finishing your menu css will look like this example:
+When your menu css is finished must look like this example:
 ![](https://www.dropbox.com/s/8eb78xbesz8qhwu/final_menu.png?raw=1)
