@@ -5,4 +5,4 @@ For bulk menu changes we use the class menu-icon as font sizing, color, responsi
 
 For specific icons we are using classes.
 
-![Theme icon](https://drive.google.com/file/d/0BwBvTQymM0xPeTFUSElzX0tweFE/view?usp=sharing) to use this icon add class themes
+![Theme icon](https://drive.google.com/file/d/0BwBvTQymM0xPeTFUSElzX0tweFE/view?usp=sharing) to use this icon add class **themes**
