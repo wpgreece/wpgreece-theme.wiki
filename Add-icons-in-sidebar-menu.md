@@ -1,7 +1,7 @@
 Welcome to the wpgreece-theme wiki!
 ## With this guide you will create a sidebar menu with icons.
 
-For bulk menu changes we use the _class_ **menu-icon** as font sizing, color, responsiveness etc.
+For bulk menu changes as font sizing, color selection and responsiveness rules we use the _class_ **menu-icon** 
 
 To display icons you have to use a second _class_. Please select from the followings:
 
@@ -22,3 +22,6 @@ To display icons you have to use a second _class_. Please select from the follow
 ![Meetups](https://www.dropbox.com/s/yno6dcir2ihvig8/meetups.png?raw=1) to use this icon add _class_ **meetups**
 
 ![News](https://www.dropbox.com/s/eh0e81vlvk0o34c/news.png?raw=1) to use this icon add _class_ **news**
+
+Finishing your menu css will have to look like this example:
+![](https://www.dropbox.com/s/8eb78xbesz8qhwu/final_menu.png?raw=1)
