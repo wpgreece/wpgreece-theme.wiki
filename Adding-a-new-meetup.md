@@ -10,3 +10,5 @@ Adding a new meetup is simple:
 ![](http://image.prntscr.com/image/a78a6ca5849148338aea12e1eec2b8b9.png)
 
 * Publish.
+
+The post will show up on the right sidebar, and will disappear after the given _Date & Time_ has passed.
