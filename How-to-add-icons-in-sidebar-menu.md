@@ -5,4 +5,4 @@ For bulk menu changes we use the _class_ **menu-icon** as font sizing, color, re
 
 To display icons you have to use a second _class_. Please select from the followings:
 
-![Theme icon](https://www.dropbox.com/s/becoi6o62eew5bo/tips.png?dl=0) to use this icon add _class_ **themes**
+![Theme icon](https://www.dropbox.com/s/becoi6o62eew5bo/tips.png) to use this icon add _class_ **themes**
