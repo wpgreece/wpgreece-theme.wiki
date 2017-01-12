@@ -17,7 +17,7 @@ To display icons you have to use a second _class_. Please select from the follow
 
 ![Resources](https://www.dropbox.com/s/zocx4t2act6tf0x/resources.png?raw=1) to use this icon add _class_ **resources**
 
-![Community](https://www.dropbox.com/s/zocx4t2act6tf0x/resources.png?raw=1) to use this icon add _class_ **community**
+![Community](https://www.dropbox.com/s/laoo8gfc7mya6kp/community.png?raw=1) to use this icon add _class_ **community**
 
 ![Meetups](https://www.dropbox.com/s/yno6dcir2ihvig8/meetups.png?raw=1) to use this icon add _class_ **meetups**
 
