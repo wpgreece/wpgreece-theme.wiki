@@ -3,7 +3,7 @@ Welcome to the wpgreece-theme wiki!
 
 For bulk menu changes as font sizing, color selection and responsiveness rules we use the _class_ **menu-icon** 
 
-To display icons you have to use a second _class_. Please select from the followings:
+To display icons you have to use a second _class_. You can select between the followings:
 
 ![Theme icon](https://www.dropbox.com/s/myx00ynqdfwkzrr/themes.png?raw=1) to use this icon add _class_ **themes**
 
