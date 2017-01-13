@@ -9,7 +9,10 @@ Under the WYSIWYG in your homepage you will see the following section
 **Featured posts** and **Full width banner**.
 
 ![](https://www.dropbox.com/s/113pvd9bxlmcxru/Screenshot_4.png?raw=1)
-### The second column is all about options in both tabs. 
+### The second column is all about options in both tabs.
+Tab **Featured posts**
 ![](https://www.dropbox.com/s/uyb791xz0b4f9bq/Screenshot_5.png?raw=1)
+Tab **Full width banner**
+![](https://www.dropbox.com/s/vh7vng9k1ek41b9/Screenshot_7.png?raw=1)
 ### The third column is available only in the first tab and is showing the selected posts.
 ![](https://www.dropbox.com/s/b166lejplp0qsde/Screenshot_6.png?raw=1)
