@@ -5,7 +5,7 @@ Under the WYSIWYG in your homepage you will see the following section
 ![](https://www.dropbox.com/s/cnimtaym7sjk5qp/Screenshot_2.png?raw=1)
 
 Τo make it more easy lets separate this image in three columns.
-### The first column on the left has 2 tabs to choose between.
+### The first column is on the left and it has 2 tabs to choose between.
 **Featured posts** and **Full width banner**.
 
 ![](https://www.dropbox.com/s/113pvd9bxlmcxru/Screenshot_4.png?raw=1)
