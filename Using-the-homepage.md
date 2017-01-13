@@ -3,3 +3,12 @@ When a static page is defined as home page you will be able to manage the posts 
 Under the WYSIWYG you will see the following section
 
 ![](https://www.dropbox.com/s/cnimtaym7sjk5qp/Screenshot_2.png?raw=1)
+
+Τo make it more easy lets separate this image in three columns.
+### The first column on the left has 2 tabs to choose between.
+**Featured posts **and** Full width banner**.
+![](https://www.dropbox.com/s/113pvd9bxlmcxru/Screenshot_4.png?raw=1)
+### The second column is all about options in both tabs. 
+![](https://www.dropbox.com/s/uyb791xz0b4f9bq/Screenshot_5.png?raw=1)
+### The third column is available only in the first tab and is showing the selected posts.
+![](https://www.dropbox.com/s/b166lejplp0qsde/Screenshot_6.png?raw=1)
